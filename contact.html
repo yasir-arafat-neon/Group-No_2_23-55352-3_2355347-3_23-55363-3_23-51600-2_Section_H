@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - ABC High School Management</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/logo.jpg" type="image/x-icon">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Sticky Navigation Menu & Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logo.jpg" alt="ABC High School Logo" class="school-logo">
+                <span id="school-name">ABC High School</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+
+        <!-- Live Clock & Dynamic Greeting Info Bar -->
+        <div class="info-bar">
+            <div>
+                <span id="time-greeting">Welcome!</span>
+                <span id="current-date"></span>
+            </div>
+            <div>
+                <strong>Clock:</strong> <span id="digital-clock">00:00:00 AM</span>
+            </div>
+        </div>
+
+        <div class="grid-2">
+            <!-- Contact Info, Social Media, and Map iframe -->
+            <div>
+                <section>
+                    <h2>Contact Information</h2>
+                    <p style="margin-bottom: 20px;">Feel free to reach out to us during school hours (Sunday to
+                        Thursday, 8:00 AM - 2:00 PM).</p>
+
+                    <ul class="contact-info-list">
+                        <li>
+                            <strong>Address:</strong>
+                            <span>Kuratoli Bosti road, Dhaka 1971</span>
+                        </li>
+                        <li>
+                            <strong>Phone:</strong>
+                            <span>+880 1234 567890</span>
+                        </li>
+                        <li>
+                            <strong>Email:</strong>
+                            <span>info@abchighschool.edu</span>
+                        </li>
+                    </ul>
+
+                    <h3 style="margin-top: 30px;">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://facebook.com" target="_blank">Facebook</a>
+                        <a href="https://twitter.com" target="_blank">Twitter</a>
+                        <a href="https://instagram.com" target="_blank">Instagram</a>
+                        <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                    </div>
+                </section>
+
+                <section>
+                    <h2>Our Campus Location</h2>
+                    <!-- Google Map iframe Requirement -->
+                    <div class="map-container">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.90244243126!2d90.39108011536294!3d23.750889394676517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b8b9df46497f%3A0xb3de47d7e481b7e4!2sDhaka%20University!5e0!3m2!1sen!2sbd!4v1626248900452!5m2!1sen!2sbd"
+                            allowfullscreen="" loading="lazy">
+                        </iframe>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Get In Touch Form -->
+            <div>
+                <section>
+                    <h2>Get In Touch</h2>
+                    <p style="margin-bottom: 20px;">Have any queries or feedback? Drop us a message using the form below
+                        and our desk staff will get back to you as soon as possible.</p>
+
+                    <form
+                        onsubmit="alert('Thank you for contacting us! Your message has been sent successfully.'); this.reset(); return false;">
+
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" placeholder="What is this regarding?" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" placeholder="Type your message here..."
+                                required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </section>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Fixed Layout Component: Scroll-to-Top Button -->
+    <button id="scroll-top-btn" title="Go to top">▲</button>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ABC High School. All rights reserved. | Current Session Year: 2026</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>

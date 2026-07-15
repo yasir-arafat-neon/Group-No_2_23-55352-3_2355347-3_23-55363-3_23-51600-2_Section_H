@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - ABC High School Management</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Menu & Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logo.jpg" alt="ABC High School Logo" class="school-logo">
+                <span id="school-name">ABC High School</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Live Clock & Dynamic Greeting Info Bar -->
+        <div class="info-bar">
+            <div>
+                <span id="time-greeting">Welcome!</span>
+                <span id="current-date"></span>
+            </div>
+            <div>
+                <strong>Clock:</strong> <span id="digital-clock">00:00:00 AM</span>
+            </div>
+        </div>
+
+        <!-- Banner Component -->
+        <div class="banner-container">
+            <img src="images/banner.jpeg" alt="School Banner" class="banner-img" id="home-banner-img">
+            <div class="banner-overlay">
+                <h2>Welcome to ABC High School</h2>
+                <p>Nurturing young minds, building future leaders since 2005.</p>
+            </div>
+        </div>
+
+        <!-- Theme Controls & Simple Alert Button Section -->
+        <section>
+            <h3>Quick Website Actions</h3>
+            <p style="margin-bottom: 15px;">Use the buttons below to interact with the page themes and trigger welcoming messages dynamically.</p>
+            <button class="btn" id="theme-toggle-btn">🌙 Dark Mode</button>
+            <button class="btn btn-secondary" onclick="window.showWelcomeAlert()">Show Welcome Alert</button>
+            <button class="btn btn-secondary" id="swap-banner-btn">Change Banner Image</button>
+        </section>
+
+        <!-- Welcome Message Section -->
+        <section>
+            <article>
+                <h2>Welcome Message</h2>
+                <p id="welcome-message-text">Welcome to ABC High School's digital hub. Here, we offer information regarding our academic curriculum, extracurricular activities, and streamlined admission procedures. ABC High School is dedicated to excellence and values student progress above all else.</p>
+                <button class="btn" id="update-welcome-btn" style="margin-top: 15px;">Update Welcome Text</button>
+            </article>
+        </section>
+
+        <!-- Principal's Message and Student Counter -->
+        <div class="grid-2">
+            <section>
+                <h2>Principal's Message</h2>
+                <p><em>"Education is not the learning of facts, but the training of the mind to think."</em></p>
+                <p style="margin-top: 10px;">At ABC High School, we focus on student-centric teaching. We prepare children to be curious, empathetic, and innovative citizens of tomorrow. We welcome you to join our family.</p>
+                <p style="margin-top: 10px; font-weight: bold;">- Mr. Mirzafar , Principal</p>
+            </section>
+
+            <section>
+                <h2>Quick Stats</h2>
+                <div class="counter-box">
+                    <h3 id="student-counter-value">Loading stats...</h3>
+                    <p>Enrolled for the current session. Join them today by registering through our portal!</p>
+                </div>
+                <a href="admission.html" class="btn" style="margin-top: 20px; display: inline-block; text-align: center;">Apply Online Now</a>
+            </section>
+        </div>
+
+        <!-- Dynamic Clubs List Section -->
+        <section class="club-section">
+            <h2>School Clubs Directory (Dynamic Array Display)</h2>
+            <p>Our students participate in a wide variety of clubs. Manage the active clubs list dynamically below:</p>
+            
+            <div class="club-controls">
+                <input type="text" id="new-club-input" placeholder="Type new club name...">
+                <button class="btn" id="add-club-btn">Add Club</button>
+            </div>
+
+            <div class="club-list-container" id="club-list">
+                <!-- Will be populated dynamically by script.js -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ABC High School. All rights reserved. | Current Session Year: 2026</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="js/script.js"></script>
+</body>
+</html>

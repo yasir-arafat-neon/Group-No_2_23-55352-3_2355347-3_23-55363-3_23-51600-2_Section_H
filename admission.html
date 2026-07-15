@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission - ABC High School Management</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Menu & Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logo.jpg" alt="ABC High School Logo" class="school-logo">
+                <span id="school-name">ABC High School</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="admission.html" class="active">Admission</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Live Clock & Dynamic Greeting Info Bar -->
+        <div class="info-bar">
+            <div>
+                <span id="time-greeting">Welcome!</span>
+                <span id="current-date"></span>
+            </div>
+            <div>
+                <strong>Clock:</strong> <span id="digital-clock">00:00:00 AM</span>
+            </div>
+        </div>
+
+        <section>
+            <h2>Student Registration Form</h2>
+            <p>Please fill out the form below to register a student for admission. Ensure all fields are filled accurately. Fields marked with (*) are required.</p>
+            
+            <!-- Success Alert Box -->
+            <div id="success-alert"></div>
+
+            <form id="registration-form" novalidate>
+                
+                <div class="grid-2">
+                    <!-- Student Name & Live Name Output -->
+                    <div class="form-group">
+                        <label for="student-name">Student Name *</label>
+                        <input type="text" id="student-name" name="student_name" placeholder="Enter student's full name" required>
+                        <div class="error-msg" id="err-student-name"></div>
+                        <!-- Live Name Output container -->
+                        <div id="processed-name-box" class="age-result" style="display: none; background-color: #f1f5f9; color: #1e3a8a; border-style: solid; border-color: #cbd5e1;"></div>
+                    </div>
+
+                    <!-- Father's Name -->
+                    <div class="form-group">
+                        <label for="father-name">Father's Name *</label>
+                        <input type="text" id="father-name" name="father_name" placeholder="Enter father's full name" required>
+                        <div class="error-msg" id="err-father-name"></div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Mother's Name -->
+                    <div class="form-group">
+                        <label for="mother-name">Mother's Name *</label>
+                        <input type="text" id="mother-name" name="mother_name" placeholder="Enter mother's full name" required>
+                        <div class="error-msg" id="err-mother-name"></div>
+                    </div>
+
+                    <!-- Date of Birth & Live Age Calculation -->
+                    <div class="form-group">
+                        <label for="dob">Date of Birth * (Must be 5 years or older)</label>
+                        <input type="date" id="dob" name="dob" required>
+                        <div class="error-msg" id="err-dob"></div>
+                        <!-- Live Age Output container -->
+                        <div id="age-result-box" class="age-result" style="display: none;"></div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Gender (Radio type) -->
+                    <div class="form-group">
+                        <label>Gender *</label>
+                        <div class="radio-group">
+                            <input type="radio" id="gender-male" name="gender" value="Male">
+                            <label for="gender-male">Male</label>
+                            
+                            <input type="radio" id="gender-female" name="gender" value="Female">
+                            <label for="gender-female">Female</label>
+                            
+                            <input type="radio" id="gender-other" name="gender" value="Other">
+                            <label for="gender-other">Other</label>
+                        </div>
+                        <div class="error-msg" id="err-gender"></div>
+                    </div>
+
+                    <!-- Blood Group (Select type) -->
+                    <div class="form-group">
+                        <label for="blood-group">Blood Group</label>
+                        <select id="blood-group" name="blood_group">
+                            <option value="">Select Blood Group</option>
+                            <option value="A+">A+</option>
+                            <option value="A-">A-</option>
+                            <option value="B+">B+</option>
+                            <option value="B-">B-</option>
+                            <option value="AB+">AB+</option>
+                            <option value="AB-">AB-</option>
+                            <option value="O+">O+</option>
+                            <option value="O-">O-</option>
+                        </select>
+                        <div class="error-msg"></div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Class (Select type) -->
+                    <div class="form-group">
+                        <label for="student-class">Class *</label>
+                        <select id="student-class" name="class" required>
+                            <option value="">Select Class</option>
+                            <option value="Class 6">Class 6</option>
+                            <option value="Class 7">Class 7</option>
+                            <option value="Class 8">Class 8</option>
+                            <option value="Class 9">Class 9</option>
+                            <option value="Class 10">Class 10</option>
+                        </select>
+                        <div class="error-msg" id="err-class"></div>
+                    </div>
+
+                    <!-- Section -->
+                    <div class="form-group">
+                        <label for="section">Section *</label>
+                        <input type="text" id="section" name="section" placeholder="e.g. A, B, Gold, Silver" required>
+                        <div class="error-msg" id="err-section"></div>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Phone Number (Tel type) -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number * (11-15 digits)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter contact number" required>
+                        <div class="error-msg" id="err-phone"></div>
+                    </div>
+
+                    <!-- Email (Email type) -->
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" placeholder="student@example.com" required>
+                        <div class="error-msg" id="err-email"></div>
+                    </div>
+                </div>
+
+                <!-- Address (Textarea) -->
+                <div class="form-group">
+                    <label for="address">Residential Address *</label>
+                    <textarea id="address" name="address" rows="3" placeholder="Enter full mailing address" required></textarea>
+                    <div class="error-msg" id="err-address"></div>
+                </div>
+
+                <div class="grid-2">
+                    <!-- Password (Password type) -->
+                    <div class="form-group">
+                        <label for="password">Portal Password * (Min 6 characters)</label>
+                        <input type="password" id="password" name="password" placeholder="Create password" required>
+                        <div class="error-msg" id="err-password"></div>
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+                        <label for="confirm-password">Confirm Password *</label>
+                        <input type="password" id="confirm-password" name="confirm_password" placeholder="Re-enter password" required>
+                        <div class="error-msg" id="err-confirm-password"></div>
+                    </div>
+                </div>
+
+                <!-- Form Action Buttons -->
+                <div class="form-actions">
+                    <button type="submit" class="btn">Submit Admission Form</button>
+                    <button type="reset" class="btn btn-secondary">Reset Form</button>
+                </div>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ABC High School. All rights reserved. | Current Session Year: 2026</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="js/script.js"></script>
+</body>
+</html>

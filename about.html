@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - ABC High School Management</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/logo.png" type="image/x-icon">
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation Menu & Header -->
+    <header id="main-header">
+        <div class="header-container">
+            <div class="logo-section">
+                <img src="images/logo.jpg" alt="ABC High School Logo" class="school-logo">
+                <span id="school-name">ABC High School</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="teachers.html">Teachers</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        
+        <!-- Live Clock & Dynamic Greeting Info Bar -->
+        <div class="info-bar">
+            <div>
+                <span id="time-greeting">Welcome!</span>
+                <span id="current-date"></span>
+            </div>
+            <div>
+                <strong>Clock:</strong> <span id="digital-clock">00:00:00 AM</span>
+            </div>
+        </div>
+
+        <!-- History, Vision and Mission -->
+        <section>
+            <h2>School History</h2>
+            <p>ABC High School was founded in 2005 with a vision to provide quality education to the children of the local community. Starting with only 50 students and 5 teachers in a small rented building, the school has grown into a premier institution housing over 1250 students and a state-of-the-art campus. Over the past two decades, we have maintained a reputation for excellence in both academics and sports.</p>
+            
+            <div class="grid-2" style="margin-top: 30px;">
+                <div>
+                    <h3>Our Vision</h3>
+                    <p>To cultivate an inclusive and inspiring learning environment that empowers students to reach their full potential, embrace lifelong learning, and contribute meaningfully to a global society.</p>
+                </div>
+                <div>
+                    <h3>Our Mission</h3>
+                    <p>To deliver a holistic education that blends rigorous academic curricula with creative arts, science, and character development, ensuring every child becomes a responsible, skilled, and global citizen.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Facilities (Lists Requirement) -->
+        <section>
+            <h2>School Facilities</h2>
+            <p>ABC High School provides modern amenities that support a wholesome education. Here are some of our primary campus facilities:</p>
+            
+            <div class="grid-2" style="margin-top: 20px;">
+                <div>
+                    <h4>Key Facilities (Unordered List)</h4>
+                    <ul>
+                        <li>Fully equipped Physics, Chemistry, and Biology Laboratories.</li>
+                        <li>High-speed computer training centers (ICT Lab).</li>
+                        <li>Well-stocked library with over 10,000 reference books and journals.</li>
+                        <li>Multi-purpose indoor sports auditorium and swimming pool.</li>
+                        <li>Spacious outdoor playing fields for football and cricket.</li>
+                        <li>Secure school transportation network covering all local zones.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Academic Milestones & History (Ordered List)</h4>
+                    <ol>
+                        <li><strong>2005:</strong> Established as "ABC Primary Prep" with 50 students.</li>
+                        <li><strong>2010:</strong> Upgraded to High School Status by the Education Board.</li>
+                        <li><strong>2015:</strong> Built the new state-of-the-art Science Wing.</li>
+                        <li><strong>2020:</strong> Received the "Best Digital High School" Award.</li>
+                        <li><strong>2025:</strong> Celebrated 20 years of academic excellence.</li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Campus Images Gallery -->
+        <section>
+            <h2>Campus Gallery</h2>
+            <p style="margin-bottom: 20px;">Check out some snapshots of our campus and student life:</p>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+                <img src="images/banner.jpeg" alt="Campus Building" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #cbd5e1;">
+                <img src="images/campus1.jpg" alt="Science Lab" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #cbd5e1;">
+                <img src="images/campus2.jpg" alt="Sports Field" style="width: 300px; height: 200px; object-fit: cover; border-radius: 8px; border: 2px solid #cbd5e1;">
+            </div>
+        </section>
+
+        <!-- External Link Section -->
+        <section style="text-align: center;">
+            <h3>Board Affiliation</h3>
+            <p style="margin-bottom: 15px;">ABC High School is fully recognized and affiliated with the National Board of Secondary Education.</p>
+            <!-- External link requirement -->
+            <a href="https://nctb.gov.bd/" target="_blank" class="btn btn-secondary">Visit Education Board Website</a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 ABC High School. All rights reserved. | Current Session Year: 2026</p>
+    </footer>
+
+    <!-- External JavaScript File -->
+    <script src="js/script.js"></script>
+</body>
+</html>
